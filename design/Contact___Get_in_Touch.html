@@ -1,0 +1,540 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Ananya Sharma | Get in Touch</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="756e5971c4f9eee6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-magenta': '#A50065',
+        'dark-purple': '#65004F',
+        'pure-white': '#FFFFFF',
+        'light-grey': '#F2F2F4',
+        'dark-charcoal': '#292929',
+        'soft-pink': '#FFECF1',
+        'soft-pink-border': '#FFD9E5',
+        'soft-pink-accent': '#FFB0CF',
+        'success': '#146E13',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#A50065',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFECF1',
+        'light-on-primary-container': '#65004F',
+        'light-secondary': '#65004F',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container': '#F2F2F4',
+        'light-surface-container-low': '#FFFCFB',
+        'light-on-surface': '#292929',
+        'light-on-surface-variant': '#5F5E5E',
+        'light-outline': '#C8C6C5',
+        'light-outline-variant': '#E4E2E1',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '450ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style data-stitch-original-href="31c2a3d5a0f689b2===../../css/portfolio.css">/* Magenta Corporate Portfolio — Custom Animations, Geometric Shapes & Print Styles */
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-transition {
+  animation: pageEnter 450ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Animated Navigation Underline */
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding-bottom: 4px;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2.5px;
+  border-radius: 9999px;
+  background-color: #A50065;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Profile Photo Entrance, Gentle Float & Rotating Magenta Gradient Border */
+@keyframes photoEntrance {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes spinMagentaRing {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes subtleGeoDrift {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.5deg);
+  }
+}
+
+.hero-photo-stage {
+  animation: photoEntrance 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-photo-float {
+  animation: gentleFloat 5s ease-in-out infinite;
+  transition: transform 250ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.hero-photo-float:hover {
+  transform: scale(1.03);
+}
+
+.magenta-gradient-ring {
+  position: relative;
+  padding: 5px;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -12px rgba(101, 0, 79, 0.22);
+}
+
+.magenta-gradient-ring::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: conic-gradient(
+    from 0deg,
+    #A50065 0deg,
+    #FFB0CF 90deg,
+    #65004F 180deg,
+    #FFECF1 270deg,
+    #A50065 360deg
+  );
+  animation: spinMagentaRing 8s linear infinite;
+  z-index: 0;
+}
+
+.magenta-gradient-ring-inner {
+  position: relative;
+  z-index: 1;
+  border-radius: 24px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+}
+
+.geo-float-slow {
+  animation: subtleGeoDrift 9s ease-in-out infinite;
+}
+
+/* Corporate Presentation Diagonal & Curved Accents */
+.diagonal-ribbon {
+  transform: skewY(-4deg);
+}
+
+.corporate-card {
+  box-shadow: 0 6px 24px -6px rgba(101, 0, 79, 0.08);
+  transition: transform 220ms cubic-bezier(0.2, 0, 0, 1),
+              box-shadow 220ms cubic-bezier(0.2, 0, 0, 1),
+              border-color 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.corporate-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px -8px rgba(101, 0, 79, 0.14);
+}
+
+/* Scroll Reveal */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 500ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Print Styles for Resume & Bio-data */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-container {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .reveal-section {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .page-transition,
+  .hero-photo-stage,
+  .hero-photo-float,
+  .magenta-gradient-ring::before,
+  .geo-float-slow {
+    animation: none !important;
+  }
+
+  .reveal-section {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+</style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col page-transition overflow-x-hidden">
+
+    <!-- Shared Top Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant no-print">
+      <div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
+        <a href="../home/Home.html" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-md">
+          <span class="w-10 h-10 rounded-lg bg-light-primary text-light-on-primary font-headline text-title-lg inline-flex items-center justify-center shadow-sm">
+            AS
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Ananya Sharma</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">Portfolio &amp; Resume</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+          <a href="../home/Home.html" class="nav-link text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../resume/Resume.html" class="nav-link text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Resume</span>
+          </a>
+          <a href="../biodata/BioData.html" class="nav-link text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Bio-data</span>
+          </a>
+          <a href="../contact/Contact.html" class="nav-link is-active text-label-lg text-light-primary">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-primary-container hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface px-6 py-4">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-3">
+          <a href="../home/Home.html" class="py-2 px-3 rounded-md text-light-on-surface hover:bg-light-surface-container text-label-lg">Home</a>
+          <a href="../resume/Resume.html" class="py-2 px-3 rounded-md text-light-on-surface hover:bg-light-surface-container text-label-lg">Resume</a>
+          <a href="../biodata/BioData.html" class="py-2 px-3 rounded-md text-light-on-surface hover:bg-light-surface-container text-label-lg">Bio-data</a>
+          <a href="../contact/Contact.html" class="py-2 px-3 rounded-md bg-light-primary-container text-light-primary text-label-lg">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 py-12 px-4 sm:px-6">
+      <div class="max-w-[1140px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Left Column: Direct Contact Details & Profiles -->
+        <aside class="lg:col-span-5 relative overflow-hidden rounded-xl bg-light-secondary text-light-on-secondary p-8 md:p-10 flex flex-col gap-8 shadow-sm">
+          <!-- Curved Magenta Geometric Corner -->
+          <div aria-hidden="true" class="absolute -bottom-16 -right-16 w-52 h-52 rounded-full bg-light-primary opacity-85 pointer-events-none"></div>
+
+          <div class="relative z-10 flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-widest text-soft-pink-accent">Direct Channels</span>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-secondary">
+              Get in Touch
+            </h1>
+            <p data-design-text-token="body-md" class="text-body-md text-soft-pink">
+              Available for software development internships, academic collaborations, and campus placement interviews.
+            </p>
+          </div>
+
+          <div class="relative z-10 flex flex-col gap-4">
+            <a href="mailto:ananya.sharma@student.edu" class="flex items-center gap-4 p-4 rounded-lg bg-light-primary bg-opacity-40 hover:bg-opacity-70 transition-colors">
+              <span class="w-11 h-11 rounded-full bg-light-surface text-light-primary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="text-label-sm text-soft-pink-accent">Email Address</span>
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-secondary break-all">ananya.sharma@student.edu</span>
+              </div>
+            </a>
+
+            <a href="tel:+919820451290" class="flex items-center gap-4 p-4 rounded-lg bg-light-primary bg-opacity-40 hover:bg-opacity-70 transition-colors">
+              <span class="w-11 h-11 rounded-full bg-light-surface text-light-primary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="text-label-sm text-soft-pink-accent">Phone Number</span>
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-secondary tabular-nums">+91 98204 51290</span>
+              </div>
+            </a>
+
+            <div class="flex items-center gap-4 p-4 rounded-lg bg-light-primary bg-opacity-40">
+              <span class="w-11 h-11 rounded-full bg-light-surface text-light-primary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="text-label-sm text-soft-pink-accent">Location</span>
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-secondary">Mumbai, Maharashtra, India</span>
+              </div>
+            </div>
+
+            <a href="https://linkedin.com/in/ananya-sharma-dev" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 rounded-lg bg-light-primary bg-opacity-40 hover:bg-opacity-70 transition-colors">
+              <span class="w-11 h-11 rounded-full bg-light-surface text-light-primary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">work</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="text-label-sm text-soft-pink-accent">LinkedIn Profile</span>
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-secondary break-all">linkedin.com/in/ananya-sharma-dev</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/ananyasharma-cs" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 rounded-lg bg-light-primary bg-opacity-40 hover:bg-opacity-70 transition-colors">
+              <span class="w-11 h-11 rounded-full bg-light-surface text-light-primary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">code</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="text-label-sm text-soft-pink-accent">GitHub Profile</span>
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-secondary break-all">github.com/ananyasharma-cs</span>
+              </div>
+            </a>
+          </div>
+        </aside>
+
+        <!-- Right Column: Interactive Contact Form -->
+        <section class="lg:col-span-7 bg-light-surface rounded-xl border border-light-outline-variant shadow-sm p-8 md:p-10 flex flex-col gap-6">
+          <div class="flex flex-col gap-1.5 border-b border-light-outline-variant pb-4">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Send a Message
+            </h2>
+            <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">
+              Fill out the form below and I will respond within 24 hours.
+            </p>
+          </div>
+
+          <!-- Success Feedback Banner (hidden by default, shown by jQuery on submit) -->
+          <div id="form-success-banner" class="hidden rounded-lg bg-light-primary-container border border-soft-pink-border p-4 flex items-center gap-3 text-light-on-primary-container" role="status">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">check_circle</span>
+            <p data-design-text-token="body-md" class="text-body-md">
+              Thank you! Your message has been recorded for Ananya Sharma.
+            </p>
+          </div>
+
+          <form id="contact-form" class="flex flex-col gap-5" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5 w-full">
+                <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Your Name</span>
+                <input id="contact-name" type="text" required placeholder="Enter your full name" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-4 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary-container outline-none transition-colors">
+              </label>
+
+              <!-- COMPONENT: input-field-icon -->
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5 w-full">
+                <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Email Address</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3.5 pointer-events-none">mail</span>
+                  <input id="contact-email" type="email" required placeholder="you@company.com" inputmode="email" class="w-full rounded-md border border-light-outline-variant bg-light-surface pl-10 pr-4 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary-container outline-none transition-colors">
+                </div>
+              </label>
+            </div>
+
+            <!-- Subject -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5 w-full">
+              <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Subject</span>
+              <input id="contact-subject" type="text" required placeholder="Internship opportunity, project inquiry, etc." class="w-full rounded-md border border-light-outline-variant bg-light-surface px-4 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary-container outline-none transition-colors">
+            </label>
+
+            <!-- Message -->
+            <label class="flex flex-col gap-1.5 w-full">
+              <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Message</span>
+              <textarea id="contact-message" rows="5" required placeholder="Write your message here..." class="w-full rounded-md border border-light-outline-variant bg-light-surface px-4 py-3 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary-container outline-none transition-colors resize-y"></textarea>
+            </label>
+
+            <p id="form-error-msg" class="hidden text-label-sm text-error" role="alert">
+              Please fill in all fields with a valid email address before sending.
+            </p>
+
+            <div class="pt-2 flex items-center justify-end">
+              <!-- COMPONENT: button-with-icon -->
+              <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label shadow-sm hover:bg-light-secondary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Send Message</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Shared Corporate Footer -->
+    <footer class="bg-light-secondary text-light-on-secondary border-t-4 border-light-primary no-print">
+      <div class="max-w-[1200px] mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-design-text-token="body-md" class="text-body-md text-soft-pink">
+          © 2026 Ananya Sharma · Personal Resume &amp; Bio-data Portfolio
+        </p>
+        <div class="flex items-center gap-6 text-label-lg">
+          <a href="../home/Home.html" class="hover:text-soft-pink-accent transition-colors">Home</a>
+          <a href="../resume/Resume.html" class="hover:text-soft-pink-accent transition-colors">Resume</a>
+          <a href="../biodata/BioData.html" class="hover:text-soft-pink-accent transition-colors">Bio-data</a>
+          <a href="../contact/Contact.html" class="hover:text-soft-pink-accent transition-colors">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    $(document).ready(function () {
+      $('#mobile-menu-toggle').on('click', function () {
+        var expanded = $(this).attr('aria-expanded') === 'true';
+        $(this).attr('aria-expanded', !expanded);
+        $('#mobile-menu').slideToggle(200);
+      });
+
+      $('#contact-form').on('submit', function (e) {
+        e.preventDefault();
+        var name = $.trim($('#contact-name').val());
+        var email = $.trim($('#contact-email').val());
+        var subject = $.trim($('#contact-subject').val());
+        var message = $.trim($('#contact-message').val());
+        var emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+        if (!name || !emailValid || !subject || !message) {
+          $('#form-success-banner').addClass('hidden');
+          $('#form-error-msg').removeClass('hidden');
+          return;
+        }
+
+        $('#form-error-msg').addClass('hidden');
+        $('#form-success-banner').removeClass('hidden').hide().fadeIn(250);
+        this.reset();
+      });
+    });
+  </script>
+
+
+</body></html>

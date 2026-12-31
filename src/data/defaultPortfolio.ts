@@ -1,0 +1,187 @@
+import { PortfolioData } from '../types/portfolio';
+
+export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
+  fullName: 'Ananya Rajesh Sharma',
+  displayName: 'Ananya Sharma',
+  initials: 'AS',
+  tagline: 'Student | Aspiring Software Developer',
+  degreeLine: 'B.Sc. Computer Science · Class of 2026',
+  bioIntro:
+    'I am a final-year Computer Science undergraduate passionate about building clean, accessible web applications and structured software systems. I combine strong fundamentals in Java, Python, and modern front-end technologies with a sharp eye for corporate-grade interface design.',
+  careerObjective:
+    'Motivated final-year B.Sc. Computer Science student seeking an entry-level Software Developer or Front-End Engineering internship to apply strong foundations in web technologies, object-oriented programming, and database design toward building reliable, user-centered products.',
+  email: 'ananya.sharma@student.edu',
+  phone: '+91 98204 51290',
+  location: 'Mumbai, Maharashtra, India',
+  shortLocation: 'Mumbai, India',
+  linkedin: 'linkedin.com/in/ananya-sharma-dev',
+  github: 'github.com/ananyasharma-cs',
+  dateOfBirth: '14 August 2005',
+  gender: 'Female',
+  nationality: 'Indian',
+  fatherName: 'Rajesh Mohan Sharma',
+  motherName: 'Meera Rajesh Sharma',
+  languagesKnown: 'English, Hindi, Marathi',
+  permanentAddress:
+    '402, Gulmohar Residency, Dadar West, Mumbai – 400028, Maharashtra',
+  hobbiesNarrative:
+    'Web interface design, solving algorithmic puzzles, reading technology journals, playing badminton, and Hindustani classical music.',
+  declarationPlace: 'Mumbai, Maharashtra',
+  declarationDate: '30 December 2026',
+  declarationText:
+    'I hereby declare that all the information furnished above is true, complete, and correct to the best of my knowledge and belief.',
+  portraitUrl: '/src/assets/images/ananya_portrait_1798649811209.jpg',
+  loginBackdropUrl: '/src/assets/images/auth_login_bg_1798649812162.jpg',
+  registerBackdropUrl: '/src/assets/images/auth_register_bg_1798649812632.jpg',
+  education: [
+    {
+      id: 'bsc',
+      qualification: 'B.Sc. Computer Science',
+      shortQualification: 'B.Sc. Computer Science',
+      institution: "St. Xavier's College, Mumbai",
+      boardDetail: "University of Mumbai (St. Xavier's College)",
+      year: '2023 – 2026',
+      yearBioData: '2026 (Pursuing)',
+      scoreLabel: 'Current Aggregate',
+      score: '8.9 CGPA',
+    },
+    {
+      id: 'hsc',
+      qualification: 'HSC (Class XII, Science)',
+      shortQualification: 'Higher Secondary (HSC)',
+      institution: 'Jai Hind Junior College (Maharashtra Board)',
+      boardDetail: 'Maharashtra State Board',
+      year: '2023',
+      yearBioData: '2023',
+      scoreLabel: 'Board Score',
+      score: '92.4%',
+    },
+    {
+      id: 'ssc',
+      qualification: 'SSC (Class X)',
+      shortQualification: 'Secondary School (SSC)',
+      institution: "St. Anne's High School (Maharashtra Board)",
+      boardDetail: 'Maharashtra State Board',
+      year: '2021',
+      yearBioData: '2021',
+      scoreLabel: 'Board Score',
+      score: '94.8%',
+    },
+  ],
+  internships: [],
+  skills: [
+    { id: 'html-css', name: 'HTML5 & CSS3', level: 95, category: 'frontend', barTone: 'primary' },
+    {
+      id: 'js-jquery',
+      name: 'JavaScript & jQuery',
+      level: 90,
+      category: 'frontend',
+      barTone: 'primary',
+    },
+    {
+      id: 'java-dsa',
+      name: 'Java (OOP & DSA)',
+      level: 88,
+      category: 'programming',
+      barTone: 'secondary',
+    },
+    { id: 'python', name: 'Python', level: 85, category: 'programming', barTone: 'secondary' },
+    { id: 'cpp', name: 'C / C++', level: 82, category: 'programming', barTone: 'primary' },
+    { id: 'mysql', name: 'MySQL & DBMS', level: 86, category: 'database', barTone: 'primary' },
+    {
+      id: 'responsive-ui',
+      name: 'Responsive UI Design',
+      level: 92,
+      category: 'frontend',
+      barTone: 'secondary',
+    },
+    { id: 'git', name: 'Git & GitHub', level: 84, category: 'database', barTone: 'secondary' },
+  ],
+  resumeTechSkills: [
+    'HTML5 & CSS3',
+    'jQuery',
+    'Tailwind CSS',
+    'MySQL',
+    'Git & GitHub',
+    'VS Code',
+  ],
+  programmingLanguages: [
+    { name: 'JavaScript (ES6+)', level: 90 },
+    { name: 'Java', level: 88 },
+    { name: 'Python', level: 85 },
+    { name: 'C / C++', level: 82 },
+  ],
+  softSkills: [
+    'Analytical Problem Solving',
+    'Team Collaboration & Leadership',
+    'Technical Presentation & Documentation',
+    'Time Management',
+  ],
+  projects: [
+    {
+      id: 'fest-portal',
+      category: 'Web App',
+      year: '2026',
+      title: 'Campus Event & Tech Fest Portal',
+      summary:
+        'Multi-page college fest registration portal with dynamic jQuery schedule filtering, form validation, and mobile-first cards.',
+      detailedDescription:
+        'Designed and implemented a responsive multi-page registration website with dynamic event filtering, live form validation, and print-ready confirmation slips for inter-collegiate participants.',
+      stack: 'HTML5 · CSS3 · JavaScript · jQuery',
+      highlights: [
+        'Dynamic category filtering across technical and cultural event schedules.',
+        'Accessible inline form validation with clear error guidance and instant confirmation.',
+        'Print-ready entry pass layout formatted cleanly for A4 and mobile browsers.',
+      ],
+    },
+    {
+      id: 'library-tracker',
+      category: 'Database',
+      year: '2025',
+      title: 'Library Inventory & Issue Tracker',
+      summary:
+        'Structured book lending system built with Python and MySQL featuring automated due-date tracking and student search.',
+      detailedDescription:
+        'Built a normalized relational database schema and CLI/web interface for tracking 1,200+ books, student loans, and automated overdue notices.',
+      stack: 'Python · MySQL',
+      highlights: [
+        'Third-normal-form schema across books, copies, members, and loan transactions.',
+        'Automated overdue fine calculation and fast ISBN/title indexing.',
+        'Exportable monthly circulation summary reports for department faculty.',
+      ],
+    },
+    {
+      id: 'gpa-calculator',
+      category: 'Desktop UI',
+      year: '2025',
+      title: 'Student Grade & GPA Calculator',
+      summary:
+        'Java Swing and JavaScript utility calculating semester SGPA and cumulative CGPA with exportable academic summary tables.',
+      detailedDescription:
+        'Developed a dual desktop and web GPA calculator supporting weighted credit hours, semester-wise cumulative projections, and printable mark-sheet summaries.',
+      stack: 'Java · JS',
+      highlights: [
+        'Instant credit-weighted SGPA and CGPA computation with grade validation.',
+        'Support for multi-semester transcript snapshots and target GPA estimation.',
+        'Clean tabular exports matching university grading scales.',
+      ],
+    },
+  ],
+  certifications: [
+    'Responsive Web Design — freeCodeCamp (2025)',
+    'Java Programming & Data Structures — NPTEL (2024)',
+    'SQL & Relational Databases — Coursera (2024)',
+  ],
+  achievements: [
+    '1st Place, Inter-Collegiate Web UI Hackathon (2025)',
+    "Dean's Merit List for Academic Excellence (2024, 2025)",
+    'Student Coordinator, CS Coding Club (2024 – 2026)',
+  ],
+  hobbiesTags: [
+    'UI/UX Prototyping',
+    'Competitive Coding',
+    'Technical Blogging',
+    'Badminton',
+    'Classical Music',
+  ],
+};

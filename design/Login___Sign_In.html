@@ -1,0 +1,534 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Sign In | Ananya Sharma Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="756e5971c4f9eee6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-magenta': '#A50065',
+        'dark-purple': '#65004F',
+        'pure-white': '#FFFFFF',
+        'light-grey': '#F2F2F4',
+        'dark-charcoal': '#292929',
+        'soft-pink': '#FFECF1',
+        'soft-pink-border': '#FFD9E5',
+        'soft-pink-accent': '#FFB0CF',
+        'success': '#146E13',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#A50065',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFECF1',
+        'light-on-primary-container': '#65004F',
+        'light-secondary': '#65004F',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container': '#F2F2F4',
+        'light-surface-container-low': '#FFFCFB',
+        'light-on-surface': '#292929',
+        'light-on-surface-variant': '#5F5E5E',
+        'light-outline': '#C8C6C5',
+        'light-outline-variant': '#E4E2E1',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '450ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style data-stitch-original-href="31c2a3d5a0f689b2===../../css/portfolio.css">/* Magenta Corporate Portfolio — Custom Animations, Geometric Shapes & Print Styles */
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-transition {
+  animation: pageEnter 450ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Animated Navigation Underline */
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding-bottom: 4px;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2.5px;
+  border-radius: 9999px;
+  background-color: #A50065;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Profile Photo Entrance, Gentle Float & Rotating Magenta Gradient Border */
+@keyframes photoEntrance {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes spinMagentaRing {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes subtleGeoDrift {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.5deg);
+  }
+}
+
+.hero-photo-stage {
+  animation: photoEntrance 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-photo-float {
+  animation: gentleFloat 5s ease-in-out infinite;
+  transition: transform 250ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.hero-photo-float:hover {
+  transform: scale(1.03);
+}
+
+.magenta-gradient-ring {
+  position: relative;
+  padding: 5px;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -12px rgba(101, 0, 79, 0.22);
+}
+
+.magenta-gradient-ring::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: conic-gradient(
+    from 0deg,
+    #A50065 0deg,
+    #FFB0CF 90deg,
+    #65004F 180deg,
+    #FFECF1 270deg,
+    #A50065 360deg
+  );
+  animation: spinMagentaRing 8s linear infinite;
+  z-index: 0;
+}
+
+.magenta-gradient-ring-inner {
+  position: relative;
+  z-index: 1;
+  border-radius: 24px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+}
+
+.geo-float-slow {
+  animation: subtleGeoDrift 9s ease-in-out infinite;
+}
+
+/* Corporate Presentation Diagonal & Curved Accents */
+.diagonal-ribbon {
+  transform: skewY(-4deg);
+}
+
+.corporate-card {
+  box-shadow: 0 6px 24px -6px rgba(101, 0, 79, 0.08);
+  transition: transform 220ms cubic-bezier(0.2, 0, 0, 1),
+              box-shadow 220ms cubic-bezier(0.2, 0, 0, 1),
+              border-color 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.corporate-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px -8px rgba(101, 0, 79, 0.14);
+}
+
+/* Scroll Reveal */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 500ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Print Styles for Resume & Bio-data */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-container {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .reveal-section {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .page-transition,
+  .hero-photo-stage,
+  .hero-photo-float,
+  .magenta-gradient-ring::before,
+  .geo-float-slow {
+    animation: none !important;
+  }
+
+  .reveal-section {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+</style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col page-transition overflow-x-hidden">
+
+    <!-- Shared Top Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant no-print">
+      <div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
+        <a href="../home/Home.html" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-md">
+          <span class="w-10 h-10 rounded-lg bg-light-primary text-light-on-primary font-headline text-title-lg inline-flex items-center justify-center shadow-sm">
+            AS
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Ananya Sharma</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">Portfolio &amp; Resume</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+          <a href="../home/Home.html" class="nav-link text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../resume/Resume.html" class="nav-link text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Resume</span>
+          </a>
+          <a href="../biodata/BioData.html" class="nav-link text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Bio-data</span>
+          </a>
+          <a href="../contact/Contact.html" class="nav-link text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-primary-container hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface px-6 py-4">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-3">
+          <a href="../home/Home.html" class="py-2 px-3 rounded-md text-light-on-surface hover:bg-light-surface-container text-label-lg">Home</a>
+          <a href="../resume/Resume.html" class="py-2 px-3 rounded-md text-light-on-surface hover:bg-light-surface-container text-label-lg">Resume</a>
+          <a href="../biodata/BioData.html" class="py-2 px-3 rounded-md text-light-on-surface hover:bg-light-surface-container text-label-lg">Bio-data</a>
+          <a href="../contact/Contact.html" class="py-2 px-3 rounded-md text-light-on-surface hover:bg-light-surface-container text-label-lg">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Corporate Auth Workspace -->
+    <main class="relative flex-1 flex items-center justify-center py-12 px-4 sm:px-6 overflow-hidden">
+      <!-- Corporate Geometric Corner Shapes -->
+      <div aria-hidden="true" class="hidden lg:block absolute -top-24 -right-24 w-96 h-96 rounded-full bg-light-primary opacity-15 pointer-events-none"></div>
+      <div aria-hidden="true" class="hidden lg:block absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-light-secondary opacity-10 pointer-events-none"></div>
+
+      <div class="relative z-10 w-full max-w-[960px] bg-light-surface rounded-xl border border-light-outline-variant shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+
+        <!-- Left Brand Panel (Background Image with Dark Purple Scrim & Curved Magenta Corner) -->
+        <aside class="lg:col-span-5 bg-light-secondary text-light-on-secondary relative overflow-hidden p-8 md:p-10 flex flex-col justify-between gap-8">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsKSj2xtE1LYv1gxPx5J42ShPnBo5BiEyN-7VKzFR5ppvO8hbJWjzV9Feq-osVggRUVcX4aLOJo8A35yPiHuGZITm5ERaHLYUcZ7i1OQROSOHbmxq33qffwv1w-cUojxuN2unvFlaAWjAWjE0C8ft1IZPCLfWhO813Of81dX7baIdOzSQJ5Fd1lMhhSw9pGmEf2Oe4-ZKkSb4iAeV-pkzZGOLi-loqJMNd6U8lj02IhHb_9jFxWF-5xg" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover pointer-events-none select-none" style="object-position: 33% center;" data-stitch-original-src="11129701915a8736===../../uploads/image-aca625.png">
+          <div aria-hidden="true" class="absolute inset-0 bg-light-secondary/75 pointer-events-none"></div>
+          <div aria-hidden="true" class="absolute -bottom-16 -right-16 w-48 h-48 rounded-full bg-light-primary opacity-85 pointer-events-none"></div>
+
+          <div class="relative z-10 flex flex-col gap-4">
+            <span class="w-12 h-12 rounded-lg bg-light-primary text-light-on-primary font-headline text-headline-sm inline-flex items-center justify-center shadow-sm">
+              AS
+            </span>
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-widest text-soft-pink-accent">Portfolio Portal</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-secondary">
+                Welcome Back
+              </h2>
+              <p data-design-text-token="body-md" class="text-body-md text-soft-pink text-pretty">
+                Sign in to manage your personal portfolio, update resume records, and export your formal bio-data.
+              </p>
+            </div>
+          </div>
+
+          <ul class="relative z-10 flex flex-col gap-3 text-body-md text-soft-pink">
+            <li class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-title-md text-soft-pink-accent" aria-hidden="true">check_circle</span>
+              <span>Edit &amp; print Curriculum Vitae</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-title-md text-soft-pink-accent" aria-hidden="true">check_circle</span>
+              <span>Download formatted Bio-data</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-title-md text-soft-pink-accent" aria-hidden="true">check_circle</span>
+              <span>Review placement inquiries</span>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Right Form Panel -->
+        <section class="lg:col-span-7 p-8 md:p-10 flex flex-col justify-center gap-6">
+          <div class="flex flex-col gap-1.5 border-b border-light-outline-variant pb-4">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Sign In
+            </h1>
+            <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">
+              Enter your registered email and password to continue.
+            </p>
+          </div>
+
+          <!-- Success Feedback Banner -->
+          <div id="login-success-banner" class="hidden rounded-lg bg-light-primary-container border border-soft-pink-border p-4 flex items-center gap-3 text-light-on-primary-container" role="status">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">check_circle</span>
+            <p data-design-text-token="body-md" class="text-body-md">
+              Signed in successfully! Redirecting to your portfolio...
+            </p>
+          </div>
+
+          <form id="login-form" class="flex flex-col gap-5" novalidate>
+            <!-- Email -->
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5 w-full">
+              <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Email Address</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3.5 pointer-events-none">mail</span>
+                <input id="login-email" type="email" required placeholder="ananya.sharma@student.edu" inputmode="email" class="w-full rounded-md border border-light-outline-variant bg-light-surface pl-10 pr-4 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary-container outline-none transition-colors">
+              </div>
+            </label>
+
+            <!-- Password -->
+            <label class="flex flex-col gap-1.5 w-full">
+              <span data-design-text-token="label-lg" class="text-label-lg text-light-on-surface">Password</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3.5 pointer-events-none">lock</span>
+                <input id="login-password" type="password" required autocomplete="current-password" placeholder="Enter your password" class="w-full rounded-md border border-light-outline-variant bg-light-surface pl-10 pr-11 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary-container outline-none transition-colors">
+                <button type="button" id="toggle-login-password" aria-label="Toggle password visibility" class="absolute right-3 text-light-on-surface-variant hover:text-light-primary inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </label>
+
+            <!-- Remember Me & Forgot Password -->
+            <div class="flex flex-wrap items-center justify-between gap-2 text-body-md">
+              <label class="inline-flex items-center gap-2 cursor-pointer text-light-on-surface">
+                <input type="checkbox" class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="text-body-md">Remember me</span>
+              </label>
+              <a href="../contact/Contact.html" class="text-label-lg text-light-primary hover:text-light-secondary transition-colors">
+                Forgot password?
+              </a>
+            </div>
+
+            <p id="login-error-msg" class="hidden text-label-sm text-error" role="alert">
+              Please enter a valid email address and password.
+            </p>
+
+            <!-- Submit Button -->
+            <!-- COMPONENT: button-primary -->
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label shadow-sm hover:bg-light-secondary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg" class="text-label-lg">Sign In</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+            </button>
+          </form>
+
+          <!-- Switch to Register -->
+          <p class="text-center text-body-md text-light-on-surface-variant pt-2 border-t border-light-outline-variant">
+            Don&#39;t have an account?
+            <a href="../register/Register.html" class="font-semibold text-light-primary hover:text-light-secondary underline underline-offset-4 transition-colors">
+              Create an Account
+            </a>
+          </p>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Shared Corporate Footer -->
+    <footer class="bg-light-secondary text-light-on-secondary border-t-4 border-light-primary no-print">
+      <div class="max-w-[1200px] mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-design-text-token="body-md" class="text-body-md text-soft-pink">
+          © 2026 Ananya Sharma · Personal Resume &amp; Bio-data Portfolio
+        </p>
+        <div class="flex items-center gap-6 text-label-lg">
+          <a href="../home/Home.html" class="hover:text-soft-pink-accent transition-colors">Home</a>
+          <a href="../resume/Resume.html" class="hover:text-soft-pink-accent transition-colors">Resume</a>
+          <a href="../biodata/BioData.html" class="hover:text-soft-pink-accent transition-colors">Bio-data</a>
+          <a href="../contact/Contact.html" class="hover:text-soft-pink-accent transition-colors">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    $(document).ready(function () {
+      $('#mobile-menu-toggle').on('click', function () {
+        var expanded = $(this).attr('aria-expanded') === 'true';
+        $(this).attr('aria-expanded', !expanded);
+        $('#mobile-menu').slideToggle(200);
+      });
+
+      $('#toggle-login-password').on('click', function () {
+        var input = $('#login-password');
+        var icon = $(this).find('.material-symbols-outlined');
+        if (input.attr('type') === 'password') {
+          input.attr('type', 'text');
+          icon.text('visibility_off');
+        } else {
+          input.attr('type', 'password');
+          icon.text('visibility');
+        }
+      });
+
+      $('#login-form').on('submit', function (e) {
+        e.preventDefault();
+        var email = $.trim($('#login-email').val());
+        var password = $('#login-password').val();
+        var emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+        if (!emailValid || !password) {
+          $('#login-success-banner').addClass('hidden');
+          $('#login-error-msg').removeClass('hidden');
+          return;
+        }
+
+        $('#login-error-msg').addClass('hidden');
+        $('#login-success-banner').removeClass('hidden').hide().fadeIn(220);
+      });
+    });
+  </script>
+
+
+</body></html>

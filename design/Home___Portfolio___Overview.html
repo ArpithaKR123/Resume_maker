@@ -1,0 +1,801 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Ananya Sharma | Portfolio &amp; Resume</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="756e5971c4f9eee6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-magenta': '#A50065',
+        'dark-purple': '#65004F',
+        'pure-white': '#FFFFFF',
+        'light-grey': '#F2F2F4',
+        'dark-charcoal': '#292929',
+        'soft-pink': '#FFECF1',
+        'soft-pink-border': '#FFD9E5',
+        'soft-pink-accent': '#FFB0CF',
+        'success': '#146E13',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#A50065',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFECF1',
+        'light-on-primary-container': '#65004F',
+        'light-secondary': '#65004F',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container': '#F2F2F4',
+        'light-surface-container-low': '#FFFCFB',
+        'light-on-surface': '#292929',
+        'light-on-surface-variant': '#5F5E5E',
+        'light-outline': '#C8C6C5',
+        'light-outline-variant': '#E4E2E1',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '450ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style data-stitch-original-href="31c2a3d5a0f689b2===../../css/portfolio.css">/* Magenta Corporate Portfolio — Custom Animations, Geometric Shapes & Print Styles */
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-transition {
+  animation: pageEnter 450ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Animated Navigation Underline */
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding-bottom: 4px;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2.5px;
+  border-radius: 9999px;
+  background-color: #A50065;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Profile Photo Entrance, Gentle Float & Rotating Magenta Gradient Border */
+@keyframes photoEntrance {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes spinMagentaRing {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes subtleGeoDrift {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.5deg);
+  }
+}
+
+.hero-photo-stage {
+  animation: photoEntrance 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-photo-float {
+  animation: gentleFloat 5s ease-in-out infinite;
+  transition: transform 250ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.hero-photo-float:hover {
+  transform: scale(1.03);
+}
+
+.magenta-gradient-ring {
+  position: relative;
+  padding: 5px;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -12px rgba(101, 0, 79, 0.22);
+}
+
+.magenta-gradient-ring::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: conic-gradient(
+    from 0deg,
+    #A50065 0deg,
+    #FFB0CF 90deg,
+    #65004F 180deg,
+    #FFECF1 270deg,
+    #A50065 360deg
+  );
+  animation: spinMagentaRing 8s linear infinite;
+  z-index: 0;
+}
+
+.magenta-gradient-ring-inner {
+  position: relative;
+  z-index: 1;
+  border-radius: 24px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+}
+
+.geo-float-slow {
+  animation: subtleGeoDrift 9s ease-in-out infinite;
+}
+
+/* Corporate Presentation Diagonal & Curved Accents */
+.diagonal-ribbon {
+  transform: skewY(-4deg);
+}
+
+.corporate-card {
+  box-shadow: 0 6px 24px -6px rgba(101, 0, 79, 0.08);
+  transition: transform 220ms cubic-bezier(0.2, 0, 0, 1),
+              box-shadow 220ms cubic-bezier(0.2, 0, 0, 1),
+              border-color 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.corporate-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px -8px rgba(101, 0, 79, 0.14);
+}
+
+/* Scroll Reveal */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 500ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Print Styles for Resume & Bio-data */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-container {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .reveal-section {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .page-transition,
+  .hero-photo-stage,
+  .hero-photo-float,
+  .magenta-gradient-ring::before,
+  .geo-float-slow {
+    animation: none !important;
+  }
+
+  .reveal-section {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+</style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col page-transition overflow-x-hidden">
+
+    <!-- Shared Top Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant no-print">
+      <div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
+        <a href="../home/Home.html" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-md">
+          <span class="w-10 h-10 rounded-lg bg-light-primary text-light-on-primary font-headline text-title-lg inline-flex items-center justify-center shadow-sm">
+            AS
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Ananya Sharma</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">Portfolio &amp; Resume</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+          <a href="../home/Home.html" class="nav-link is-active text-label-lg text-light-primary">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../resume/Resume.html" class="nav-link text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Resume</span>
+          </a>
+          <a href="../biodata/BioData.html" class="nav-link text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Bio-data</span>
+          </a>
+          <a href="../contact/Contact.html" class="nav-link text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-primary-container hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface px-6 py-4">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-3">
+          <a href="../home/Home.html" class="py-2 px-3 rounded-md bg-light-primary-container text-light-primary text-label-lg">Home</a>
+          <a href="../resume/Resume.html" class="py-2 px-3 rounded-md text-light-on-surface hover:bg-light-surface-container text-label-lg">Resume</a>
+          <a href="../biodata/BioData.html" class="py-2 px-3 rounded-md text-light-on-surface hover:bg-light-surface-container text-label-lg">Bio-data</a>
+          <a href="../contact/Contact.html" class="py-2 px-3 rounded-md text-light-on-surface hover:bg-light-surface-container text-label-lg">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- HERO SECTION with Corporate Magenta Geometric Corner & Diagonal Shapes -->
+      <section class="relative overflow-hidden bg-light-surface border-b border-light-outline-variant">
+        <!-- Large Curved Magenta Corner Element (Top Right) -->
+        <div aria-hidden="true" class="hidden lg:block absolute -top-24 -right-24 w-[520px] h-[520px] rounded-full bg-light-primary opacity-95 pointer-events-none"></div>
+        <!-- Dark Purple Diagonal Accent -->
+        <div aria-hidden="true" class="hidden lg:block absolute top-16 right-40 w-[340px] h-[340px] rounded-full bg-light-secondary opacity-30 geo-float-slow pointer-events-none"></div>
+        <!-- Soft Pink Geometric Pill Accent (Bottom Left) -->
+        <div aria-hidden="true" class="absolute -bottom-10 -left-12 w-56 h-20 rounded-full bg-light-primary-container diagonal-ribbon opacity-90 pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-[1200px] mx-auto px-6 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Left Column: Intro & CTAs -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start px-4 py-1.5 rounded-full bg-light-primary-container border border-soft-pink-border">
+              <span class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-light-on-primary-container">B.Sc. Computer Science · Class of 2026</span>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                Hello, I&#39;m <span class="text-light-primary">Ananya Sharma</span>
+              </h1>
+              <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-secondary">
+                Student | Aspiring Software Developer
+              </p>
+            </div>
+
+            <p data-design-text-token="body-lg" class="text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              I am a final-year Computer Science undergraduate passionate about building clean, accessible web applications and structured software systems. I combine strong fundamentals in Java, Python, and modern front-end technologies with a sharp eye for corporate-grade interface design.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <!-- COMPONENT: button-primary -->
+              <a href="../resume/Resume.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label shadow-sm hover:bg-light-secondary transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">View Resume</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="../biodata/BioData.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-surface text-light-primary border-2 border-light-primary font-label hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">View Bio-data</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">badge</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Animated Original Profile Photograph with Geometric Frame -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="relative flex items-center justify-center">
+              <!-- Decorative Magenta Geometric Backplates -->
+              <div aria-hidden="true" class="absolute -top-5 -left-5 w-28 h-28 rounded-tl-xl rounded-br-xl bg-light-primary-container border border-soft-pink-border geo-float-slow"></div>
+              <div aria-hidden="true" class="absolute -bottom-5 -right-5 w-32 h-32 rounded-br-xl rounded-tl-xl bg-light-secondary opacity-90"></div>
+
+              <!-- Animated Photo Stage: Fade-in + Scale-up + Gentle Float + Rotating Magenta Gradient Ring -->
+              <div class="hero-photo-stage relative z-10">
+                <div class="hero-photo-float">
+                  <div class="magenta-gradient-ring w-[290px] sm:w-[330px] h-[350px] sm:h-[390px]">
+                    <div class="magenta-gradient-ring-inner w-full h-full">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtE8goNzGVOeAc0I7UsSh0OD1yM7Bqoxe9n_KJHchR1yuQdr9EB4uzxdkdyaiVaMw7esz5xTXHDxJZpJ2x0Ms9BGU5C6f5lmrN9KX6EU2VTwec8P4a7uovTnoi4DEeM2z83Olsr5NUYt5RPartkXxaKHI6x_HG1tftrwJUgu_kaRxNZnS6qgt3Tbfi31Ue-1F2UXxtGfsJEfsJQ_Z97zf9YreXs4B9R62AuajXblQ0iYLpI59yUgRY2D8" alt="Studio portrait photograph of Ananya Sharma" class="w-full h-full object-cover object-top" data-stitch-original-src="bcf1746c71504e4d===../../images/profile_portrait.jpg">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT ME SECTION -->
+      <section id="about" class="py-16 bg-light-surface reveal-section">
+        <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-4 flex flex-col gap-3">
+            <div class="inline-block self-start px-4 py-1.5 rounded-sm bg-light-primary text-light-on-primary">
+              <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">About Me</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Focused on Structured Code &amp; Thoughtful Design
+            </h2>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-6 flex flex-col gap-3">
+              <span class="w-10 h-10 rounded-md bg-light-primary-container text-light-primary inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">code</span>
+              </span>
+              <h3 data-design-text-token="title-lg" class="text-title-lg text-light-on-surface">Full-Stack Foundations</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">
+                Experienced in building responsive front-end interfaces with HTML5, CSS3, JavaScript, and jQuery, backed by SQL databases and object-oriented Java and Python logic.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-6 flex flex-col gap-3">
+              <span class="w-10 h-10 rounded-md bg-light-primary-container text-light-primary inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">workspace_premium</span>
+              </span>
+              <h3 data-design-text-token="title-lg" class="text-title-lg text-light-on-surface">Academic Excellence</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">
+                Maintaining an 8.9 CGPA in B.Sc. Computer Science while leading college coding club workshops and presenting practical web engineering assignments.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION SECTION (Light Grey Secondary Background #F2F2F4) -->
+      <section id="education" class="py-16 bg-light-surface-container border-y border-light-outline-variant reveal-section">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <div class="inline-block self-start px-4 py-1.5 rounded-sm bg-light-primary text-light-on-primary">
+                <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">Education</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+                Academic Background
+              </h2>
+            </div>
+            <a href="../resume/Resume.html" class="inline-flex items-center gap-1.5 text-label-lg text-light-primary hover:text-light-secondary transition-colors">
+              <span data-design-text-token="label-lg">Full Qualification Table</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-2">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">2023 – 2026</span>
+                <h3 data-design-text-token="title-lg" class="text-title-lg text-light-on-surface">B.Sc. Computer Science</h3>
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">St. Xavier&#39;s College, Mumbai</p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">Current Aggregate</span>
+                <span data-design-text-token="label-lg" class="text-label-lg text-light-primary tabular-nums">8.9 CGPA</span>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-2">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">2021 – 2023</span>
+                <h3 data-design-text-token="title-lg" class="text-title-lg text-light-on-surface">Higher Secondary (HSC)</h3>
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">Jai Hind Junior College, Science</p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">Board Score</span>
+                <span data-design-text-token="label-lg" class="text-label-lg text-light-primary tabular-nums">92.4%</span>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-2">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">2021</span>
+                <h3 data-design-text-token="title-lg" class="text-title-lg text-light-on-surface">Secondary School (SSC)</h3>
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">St. Anne&#39;s High School, Mumbai</p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">Board Score</span>
+                <span data-design-text-token="label-lg" class="text-label-lg text-light-primary tabular-nums">94.8%</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECHNICAL SKILLS SECTION (Interactive jQuery Filter) -->
+      <section id="skills" class="py-16 bg-light-surface reveal-section">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <div class="inline-block self-start px-4 py-1.5 rounded-sm bg-light-primary text-light-on-primary">
+                <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">Technical Skills</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+                Core Technologies &amp; Tools
+              </h2>
+            </div>
+
+            <!-- Interactive jQuery Skill Category Filter -->
+            <div class="flex flex-wrap gap-2" role="group" aria-label="Filter skills by category">
+              <button type="button" data-skill-filter="all" class="skill-filter-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary text-label-sm transition-colors">All</button>
+              <button type="button" data-skill-filter="frontend" class="skill-filter-btn px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-primary-container text-label-sm transition-colors">Web &amp; UI</button>
+              <button type="button" data-skill-filter="programming" class="skill-filter-btn px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-primary-container text-label-sm transition-colors">Languages</button>
+              <button type="button" data-skill-filter="database" class="skill-filter-btn px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-primary-container text-label-sm transition-colors">Data &amp; Tools</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="skill-item corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-5 flex flex-col gap-3" data-category="frontend">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-surface">HTML5 &amp; CSS3</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">95%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full bg-light-primary rounded-full" style="width: 95%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-5 flex flex-col gap-3" data-category="frontend">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-surface">JavaScript &amp; jQuery</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">90%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full bg-light-primary rounded-full" style="width: 90%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-5 flex flex-col gap-3" data-category="programming">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-surface">Java (OOP &amp; DSA)</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">88%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full bg-light-secondary rounded-full" style="width: 88%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-5 flex flex-col gap-3" data-category="programming">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-surface">Python</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">85%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full bg-light-secondary rounded-full" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-5 flex flex-col gap-3" data-category="programming">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-surface">C / C++</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">82%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full bg-light-primary rounded-full" style="width: 82%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-5 flex flex-col gap-3" data-category="database">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-surface">MySQL &amp; DBMS</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">86%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full bg-light-primary rounded-full" style="width: 86%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-5 flex flex-col gap-3" data-category="frontend">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-surface">Responsive UI Design</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">92%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full bg-light-secondary rounded-full" style="width: 92%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-5 flex flex-col gap-3" data-category="database">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="text-title-md text-light-on-surface">Git &amp; GitHub</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">84%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full bg-light-secondary rounded-full" style="width: 84%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED PROJECTS SECTION -->
+      <section id="projects" class="py-16 bg-light-surface-container border-y border-light-outline-variant reveal-section">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-10">
+          <div class="flex flex-col gap-2">
+            <div class="inline-block self-start px-4 py-1.5 rounded-sm bg-light-primary text-light-on-primary">
+              <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">Featured Projects</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Selected Academic &amp; Web Builds
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-6 flex flex-col justify-between gap-5 h-full">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container text-label-sm">Web App</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">2026</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="text-title-lg text-light-on-surface">Campus Event &amp; Tech Fest Portal</h3>
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">
+                  Multi-page college fest registration portal with dynamic jQuery schedule filtering, form validation, and mobile-first cards.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">HTML5 · jQuery · CSS3</span>
+                <a href="../resume/Resume.html" class="inline-flex items-center gap-1 text-label-lg text-light-primary hover:text-light-secondary">
+                  <span>Details</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-6 flex flex-col justify-between gap-5 h-full">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container text-label-sm">Database</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">2025</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="text-title-lg text-light-on-surface">Library Inventory &amp; Issue Tracker</h3>
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">
+                  Structured book lending system built with Python and MySQL featuring automated due-date tracking and student search.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">Python · MySQL</span>
+                <a href="../resume/Resume.html" class="inline-flex items-center gap-1 text-label-lg text-light-primary hover:text-light-secondary">
+                  <span>Details</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="corporate-card bg-light-surface rounded-lg border border-light-outline-variant p-6 flex flex-col justify-between gap-5 h-full">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container text-label-sm">Desktop UI</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">2025</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="text-title-lg text-light-on-surface">Student Grade &amp; GPA Calculator</h3>
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">
+                  Java Swing and JavaScript utility calculating semester SGPA and cumulative CGPA with exportable academic summary tables.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">Java · JS</span>
+                <a href="../resume/Resume.html" class="inline-flex items-center gap-1 text-label-lg text-light-primary hover:text-light-secondary">
+                  <span>Details</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT INFORMATION BANNER -->
+      <section id="contact-preview" class="py-16 bg-light-surface reveal-section">
+        <div class="max-w-[1200px] mx-auto px-6">
+          <div class="relative overflow-hidden rounded-xl bg-light-secondary text-light-on-secondary p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div aria-hidden="true" class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-light-primary opacity-60 pointer-events-none"></div>
+
+            <div class="lg:col-span-7 relative z-10 flex flex-col gap-3">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-secondary">
+                Ready for Internships &amp; Entry-Level Roles
+              </h2>
+              <p data-design-text-token="body-lg" class="text-body-lg text-soft-pink max-w-prose">
+                Reach out directly via email, phone, or the interactive contact page for project collaborations and campus placement opportunities.
+              </p>
+              <div class="flex flex-wrap gap-6 pt-2 text-body-md text-light-on-secondary">
+                <span class="inline-flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                  <span>ananya.sharma@student.edu</span>
+                </span>
+                <span class="inline-flex items-center gap-2 tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>+91 98204 51290</span>
+                </span>
+                <span class="inline-flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                  <span>Mumbai, India</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 relative z-10 flex lg:justify-end">
+              <a href="../contact/Contact.html" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-surface text-light-primary font-label shadow-sm hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="text-label-lg">Open Contact Page</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Corporate Footer -->
+    <footer class="bg-light-secondary text-light-on-secondary border-t-4 border-light-primary no-print">
+      <div class="max-w-[1200px] mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-design-text-token="body-md" class="text-body-md text-soft-pink">
+          © 2026 Ananya Sharma · Personal Resume &amp; Bio-data Portfolio
+        </p>
+        <div class="flex items-center gap-6 text-label-lg">
+          <a href="../home/Home.html" class="hover:text-soft-pink-accent transition-colors">Home</a>
+          <a href="../resume/Resume.html" class="hover:text-soft-pink-accent transition-colors">Resume</a>
+          <a href="../biodata/BioData.html" class="hover:text-soft-pink-accent transition-colors">Bio-data</a>
+          <a href="../contact/Contact.html" class="hover:text-soft-pink-accent transition-colors">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    $(document).ready(function () {
+      // Mobile navigation drawer toggle
+      $('#mobile-menu-toggle').on('click', function () {
+        var expanded = $(this).attr('aria-expanded') === 'true';
+        $(this).attr('aria-expanded', !expanded);
+        $('#mobile-menu').slideToggle(200);
+      });
+
+      // jQuery Skill Category Filter
+      $('.skill-filter-btn').on('click', function () {
+        var category = $(this).data('skill-filter');
+        $('.skill-filter-btn')
+          .removeClass('bg-light-primary text-light-on-primary')
+          .addClass('bg-light-surface-container text-light-on-surface');
+        $(this)
+          .removeClass('bg-light-surface-container text-light-on-surface')
+          .addClass('bg-light-primary text-light-on-primary');
+
+        if (category === 'all') {
+          $('.skill-item').fadeIn(200);
+        } else {
+          $('.skill-item').hide();
+          $('.skill-item[data-category="' + category + '"]').fadeIn(220);
+        }
+      });
+
+      // Scroll Reveal for sections
+      function revealOnScroll() {
+        var windowBottom = $(window).scrollTop() + $(window).height();
+        $('.reveal-section').each(function () {
+          var sectionTop = $(this).offset().top;
+          if (sectionTop < windowBottom - 40) {
+            $(this).addClass('is-visible');
+          }
+        });
+      }
+      revealOnScroll();
+      $(window).on('scroll', revealOnScroll);
+    });
+  </script>
+
+
+</body></html>
