@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { LogOut, Menu, X } from 'lucide-react';
+import { LayoutGrid, LogOut, Menu, X } from 'lucide-react';
 import { ActiveSession, PageRoute } from '../types/portfolio';
 
 interface NavbarProps {
@@ -63,8 +63,22 @@ export function Navbar({
           })}
         </nav>
 
-        {/* Zone 3: 1 primary action */}
+        {/* Zone 3: Frame Selection button & primary auth action */}
         <div className="hidden md:flex items-center gap-3 shrink-0">
+          <button
+            type="button"
+            onClick={() => handleNav('frames')}
+            aria-current={currentRoute === 'frames' ? 'page' : undefined}
+            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+              currentRoute === 'frames'
+                ? 'bg-white text-light-primary border border-white'
+                : 'bg-white/15 text-white border border-white/35 hover:bg-white/25'
+            }`}
+          >
+            <LayoutGrid className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>Frame Selection</span>
+          </button>
+
           {session ? (
             <button
               type="button"
@@ -123,6 +137,18 @@ export function Navbar({
                 </button>
               );
             })}
+            <button
+              type="button"
+              onClick={() => handleNav('frames')}
+              className={`py-2.5 px-3 rounded-md text-left text-sm font-semibold transition-colors cursor-pointer flex items-center gap-2 ${
+                currentRoute === 'frames'
+                  ? 'bg-light-primary-container text-light-primary'
+                  : 'text-light-on-surface hover:bg-light-surface-container'
+              }`}
+            >
+              <LayoutGrid className="w-4 h-4" aria-hidden="true" />
+              <span>Frame Selection</span>
+            </button>
             <div className="pt-2 mt-1 border-t border-light-outline-variant">
               {session ? (
                 <button

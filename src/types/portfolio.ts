@@ -1,4 +1,11 @@
-export type PageRoute = 'home' | 'resume' | 'biodata' | 'contact' | 'login' | 'register';
+export type PageRoute =
+  | 'home'
+  | 'resume'
+  | 'biodata'
+  | 'contact'
+  | 'login'
+  | 'register'
+  | 'frames';
 
 export type SkillCategory = 'all' | 'frontend' | 'programming' | 'database';
 
