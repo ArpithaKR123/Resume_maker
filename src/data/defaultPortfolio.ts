@@ -30,9 +30,9 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
   declarationDate: '30 December 2026',
   declarationText:
     'I hereby declare that all the information furnished above is true, complete, and correct to the best of my knowledge and belief.',
-  portraitUrl: '/src/assets/images/ananya_portrait_1798649811209.jpg',
-  loginBackdropUrl: '/src/assets/images/auth_login_bg_1798649812162.jpg',
-  registerBackdropUrl: '/src/assets/images/auth_register_bg_1798649812632.jpg',
+  portraitUrl: './src/assets/images/ananya_portrait_1798649811209.jpg',
+  loginBackdropUrl: './src/assets/images/auth_login_bg_1798649812162.jpg',
+  registerBackdropUrl: './src/assets/images/auth_register_bg_1798649812632.jpg',
   education: [
     {
       id: 'bsc',

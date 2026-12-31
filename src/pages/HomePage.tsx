@@ -197,7 +197,7 @@ export function HomePage({ data, session, onNavigate }: HomePageProps) {
           </div>
         </div>
         <img
-          src="/assets/aistudio/image_18391397.png"
+          src="./assets/aistudio/image_18391397.png"
           alt=""
           aria-hidden="true"
           className="pointer-events-none select-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-full w-[300px] sm:w-[380px] lg:w-[460px] object-cover object-center z-[1] opacity-80 [mask-image:linear-gradient(to_right,transparent_0%,black_20%,black_80%,transparent_100%)]"

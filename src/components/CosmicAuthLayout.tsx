@@ -25,7 +25,7 @@ export function CosmicAuthLayout({ mode, onNavigate, children }: CosmicAuthLayou
         {/* Left Visual Panel using Uploaded Photo */}
         <aside className="lg:col-span-7 relative overflow-hidden bg-[#f9a6ba] min-h-[280px] sm:min-h-[340px] lg:min-h-full flex flex-col justify-between p-6 sm:p-10">
           <img
-            src="/assets/aistudio/image_1575e3f5.png"
+            src="./assets/aistudio/image_1575e3f5.png"
             alt="Smiling woman working on a laptop against a pink studio background"
             className="absolute inset-0 w-full h-full object-cover object-[center_22%] pointer-events-none select-none"
           />
